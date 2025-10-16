@@ -1,0 +1,8 @@
+{
+  "device_types": {
+    "cloud":  { "mips": 44800, "busyPower": 87.53, "idlePower": 59.0, "upBwMbps": 10000, "downBwMbps": 10000},
+    "proxy":  { "mips": 2800,  "busyPower": 107.339, "idlePower": 83.4333, "upBwMbps": 10000, "downBwMbps": 10000 },
+    "gateway": { "mips": 2800, "busyPower": 87.53, "idlePower": 59.0, "upBwMbps": 10000, "downBwMbps": 10000 },
+    "mobile": { "mips": 500,   "busyPower": 87.53,   "idlePower": 82.44,  "upBwMbps": 10000, "downBwMbps": 270 }
+  }
+}

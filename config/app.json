@@ -1,0 +1,12 @@
+{
+  "app_id": "Cardiovascular Health Monitoring Application CHM",
+  "sensor_period_s": 10.0,
+  "number_of_mobile_users": 5,
+   "sensor_transmission_time_sec": 10.0,
+  "modules": {
+    "clientModule": { "ram": 128,  "mips": 150, "size": 100 },
+    "mService1":   { "ram": 512,  "mips": 250, "size": 200 },
+    "mService2":   { "ram": 512,  "mips": 350, "size": 200 },
+    "mService3":   { "ram": 2048, "mips": 450, "size": 1000 }
+  }
+}
